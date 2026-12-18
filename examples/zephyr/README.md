@@ -6,7 +6,7 @@ Building of the Zephyr example applications is detailed below.
 
 Before getting started, make sure you have a proper Zephyr development
 environment. You can follow the official
-[Zephyr Getting Started Guide](https://docs.zephyrproject.org/latest/getting_started/index.html).
+[Zephyr Getting Started Guide](https://docs.zephyrproject.org/latest/develop/getting_started/index.html).
 
 ### Initialization
 
